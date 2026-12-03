@@ -1,0 +1,6 @@
+/* Le bandeau blanc sépare la couverture beige du fond de page. */
+.press-layout{grid-template-columns:250px minmax(0,720px);gap:36px;align-items:stretch}
+.press-cover{background:#fff;padding:24px 20px;align-self:stretch}
+.press-cover img{width:210px}
+@media(max-width:850px){.press-layout{grid-template-columns:190px minmax(0,1fr);gap:30px}.press-cover img{width:150px}}
+@media(max-width:650px){.press-layout{grid-template-columns:1fr;gap:28px}.press-cover{width:165px;margin:0 auto;padding:20px}.press-cover img{width:125px}}
