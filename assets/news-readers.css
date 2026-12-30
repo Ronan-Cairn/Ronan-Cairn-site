@@ -1,0 +1,9 @@
+/* Bulletin des premiers lecteurs : couleurs et typographie du site. */
+.news-readers .news-image-link{display:block;cursor:zoom-in}
+.news-readers .news-review-link{color:var(--accent)}
+.news-readers .reader-quote{margin:24px 0;padding:0 0 0 20px;border-left:2px solid var(--accent)}
+.news-readers .reader-quote p{margin-bottom:10px}
+.news-readers .reader-quote footer{font:12px/1.6 var(--sans);color:var(--muted)}
+.news-readers .reader-quote strong{font-weight:400}
+.news-readers .reader-quote footer span{color:var(--accent);white-space:nowrap}
+.news-readers .news-signature{margin-top:24px}
